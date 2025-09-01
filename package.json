@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "start": "node server.js"
   },
   "keywords": [
-    "SENAI", "API", "backend"],
+    "SENAI",
+    "API",
+    "backend"
+  ],
   "author": "Beatriz Miotto",
   "license": "MIT",
   "description": "Projeto exemplo para filtros e verbos HTTP - GET e POST",
@@ -16,5 +20,13 @@
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/biamiotto/body-query.git"
+  },
+  "bugs": {
+    "url": "https://github.com/biamiotto/body-query/issues"
+  },
+  "homepage": "https://github.com/biamiotto/body-query#readme"
 }
